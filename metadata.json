@@ -1,0 +1,6 @@
+{
+  "name": "Tesla Model S",
+  "description": "A premium futuristic landing page for the Tesla Model S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
